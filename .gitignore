@@ -1,0 +1,35 @@
+# 環境変数（APIキー等）
+backend/.env
+
+# SQLite DB（ローカル開発用・本番はコンテナ内に生成）
+backend/*.db
+
+# Google Cloud 認証情報（誤コミット防止）
+# サービスアカウントJSONは使わず gcloud ADC または GOOGLE_API_KEY 環境変数を推奨
+**/*service-account*.json
+**/*credentials*.json
+**/*serviceaccount*.json
+**/gcp-key*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+backend/.venv/
+backend/venv/
+
+# Node.js
+frontend/node_modules/
+frontend/.pnpm-store/
+
+# ビルド成果物
+frontend/dist/
+backend/static/
+
+# テストファイル・開発用スクリプト
+backend/test_*.py
+backend/test_data/
+backend/tranlation_detection_testcases_template.md
+
+#　各種ドキュメント
+docs/

@@ -1,0 +1,8 @@
+# Claude Code に読み込まれたくないファイルの種類を指定する
+
+.env
+.env.\*
+_.pem
+_.key
+_secret_
+_credential_
